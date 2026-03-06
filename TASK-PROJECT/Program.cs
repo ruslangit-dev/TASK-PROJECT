@@ -1,2 +1,3 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Console.WriteLine("kubunu oyrenmek istediyiniz ededi daxil edin:");
+int numberFromUser = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("daxil etdiyiniz ededin kubu: " + numberFromUser * numberFromUser * numberFromUser);
